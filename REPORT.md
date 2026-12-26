@@ -65,7 +65,9 @@ below as filenames with .vtt appended. The source URL is
 `https://www.w3.org/WAI/wai-videos/perspectives/en/perspectives_KEY.en.vtt`.
 Use the URL suffix text-to-speech for speech and speech-recognition for voice.
 Run `node measure.mjs FOLDER` and compare the JSON with examples/measurements.json.
-Source tracks may change. The eight included keys are captions, contrast, controls,
+From the root run `node check-tracks.mjs FOLDER` to repeat the global solve
+on the original text and reparse each feasible output in memory. This check
+matched all 24 numerical trials. Source tracks may change. The eight included keys are captions, contrast, controls,
 customizable, keyboard, layout, notifications and understandable. Speech and voice
 were excluded because they use speaker markup. Coverage is limited to 89 cues from
 one English series.
@@ -117,6 +119,13 @@ Chromium viewports, keyboard operation, labelled controls, invalid imports, conf
 navigation, bilingual display, same-origin requests, and byte-for-byte export.
 Phone viewports are simulated. Screen readers, other engines and hardware phones
 were not tested. This work measures timing constraints, not caption quality.
+
+On 2026-12-27 AEDT, the [live deployment](https://loaff123.github.io/cueslack/)
+passed all four browser checks against the local files, including SRT and VTT downloads.
+Run `python3 -B browser.py build/live --live` to compare the current deployment with
+this checkout. The recorded performance sample is one run. On a clean extraction
+the same five-run global median was 62.021 ms and process peak RSS was 107,060 KiB.
+Both observations met the gates.
 
 ## Rights and dependencies
 

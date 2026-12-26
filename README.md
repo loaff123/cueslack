@@ -1,5 +1,7 @@
 # CueSlack
 
+[Open the subtitle editor](https://loaff123.github.io/cueslack/) · [在线校时](https://loaff123.github.io/cueslack/)
+
 The second cue needs 2,134 ms on screen. Moving its start earlier would collide with
 the first cue. CueSlack moves both boundaries and checks the rest of the track before
 exporting. On the six-cue example, a 332 ms shift allowance works. At 331 ms the

@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parent
 WEB = '.nojekyll app.mjs index.html style.css core.mjs audit.mjs examples/night.vtt'.split()
 FILES = WEB + """
 README.md ACCEPTANCE.md REPORT.md runtime.lock browser.lock release.py browser.py
-cli.mjs verify.mjs oracle.py oracle_bridge.mjs benchmark.mjs measure.mjs
+cli.mjs verify.mjs oracle.py oracle_bridge.mjs benchmark.mjs measure.mjs check-tracks.mjs
 examples/river.srt examples/damaged.vtt examples/locked.json examples/measurements.json
 evidence/night.vtt evidence/river.srt evidence/night.json evidence/river.json
 evidence/comparison.json evidence/oracle.json evidence/stress.json
