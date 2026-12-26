@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self'; style-src 'self' 'unsafe-inline'; img-src data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>CueSlack · Subtitle timing</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap line">
+<div class="logo"><svg viewBox="0 0 40 32" width="40" height="32" fill="currentColor" aria-hidden="true"><path d="M0 1h24v8H0zM10 12h30v8H10zM2 23h20v8H2z"/></svg>CueSlack</div>
+<div class="tools"><span class="privacy" data-cn="文件仅在本机处理">Files stay on this device</span><button id="lang" lang="zh-CN">简体中文</button></div>
+</div></header>
+<main class="wrap">
+<div class="line lead">
+<div><div class="over" data-cn="字幕校时">SUBTITLE TIMING</div><h1 id="name">Night crossing</h1><div class="meta" id="meta"></div></div>
+<div class="tools"><input type="file" id="file" accept=".srt,.vtt" hidden>
+<button class="outline" id="open" data-cn="打开字幕">Open track</button>
+<button id="export" class="primary" disabled><span data-cn="导出">Export</span> <span id="format">VTT</span> ↓</button></div>
+</div>
+<p id="error" role="alert" hidden></p>
+<div class="work">
+<aside>
+<div class="line"><h2 data-cn="时间限制">Timing rules</h2><button class="link" id="reset" data-cn="重置">Reset</button></div>
+<div class="control"><label for="cps" data-cn="每秒最多字符数">Reading limit</label>
+<div class="field"><input id="cps" type="number" min="1" max="100" value="15" required><span data-cn="字符 / 秒">chars / sec</span></div></div>
+<div class="control"><label for="shiftMs" data-cn="起止点最大偏移">Max shift per endpoint</label>
+<div class="field"><input id="shiftMs" type="number" min="0" max="60000" value="500" required><span>ms</span></div></div>
+<div class="control"><label for="minMs" data-cn="最短显示时长">Minimum duration</label>
+<div class="field"><input id="minMs" type="number" min="1" max="60000" value="800" required><span>ms</span></div></div>
+<div class="control"><label for="gapMs" data-cn="最小间隔">Minimum gap</label>
+<div class="field"><input id="gapMs" type="number" min="0" max="10000" value="80" required><span>ms</span></div></div>
+<div class="control"><label for="limitMs" data-cn="片尾时间">Clip end</label>
+<div class="field"><input id="limitMs" type="number" min="1" max="359999999" required><span>ms</span></div></div>
+<p class="note" data-cn="按可见字素计数，含空格和标点。片尾默认为原字幕最晚结束时间。">Counts graphemes, including spaces and punctuation. Clip end defaults to the latest original end.</p>
+<button id="sample" class="link" data-cn="载入夜行示例">Load night crossing example</button>
+</aside>
+<section aria-label="Timing review / 校时复核">
+<div class="summary" id="summary" role="status">
+<div><div class="state" id="state"></div><div id="metric"></div></div>
+<div><span id="labelA"></span><strong id="valueA"></strong></div>
+<div><span id="labelB"></span><strong id="valueB"></strong></div>
+</div>
+<div class="chart">
+<div class="line"><h2 data-cn="时间轴">Timeline</h2><div class="key"><span data-cn="原始">Original</span><span data-cn="建议">Proposed</span></div></div>
+<div id="timeline" aria-hidden="true"></div>
+<div class="line" id="axis"></div>
+<div class="explain"><div id="why"></div><button class="link" id="jump" data-cn="跳至关键字幕" hidden>Show constraint</button><button class="link" id="relax" hidden></button></div>
+</div>
+<div class="line listing"><h2 data-cn="逐条复核">Cue review</h2><button class="link" id="unlock" data-cn="全部解锁">Unlock all</button></div>
+<div id="rows"></div>
+<div class="line pager"><button id="prev" data-cn="上一页">← Previous</button><span id="page"></span><button id="next" data-cn="下一页">Next →</button></div>
+</section>
+</div>
+<footer><p data-cn="支持 UTF-8 纯文本 SRT 和 WebVTT，最大 2 MB。不分析音频和镜头。请在原片中逐条核对同步情况。">Plain UTF-8 SRT and WebVTT up to 2 MB. No audio or shot analysis. Review sync against the video before use.</p>
+<a href="https://github.com/loaff123/cueslack" data-cn="源码与验证">Source &amp; validation</a></footer>
+</main>
+<script type="module" src="app.mjs"></script>
+</body>
+</html>

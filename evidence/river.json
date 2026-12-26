@@ -1,0 +1,25 @@
+{
+  "ok": true,
+  "peakMs": 160,
+  "totalMs": 380,
+  "moved": 2,
+  "tight": {
+    "from": 0,
+    "to": 2,
+    "shortMs": 2,
+    "earliest": 1221,
+    "latest": 1219
+  },
+  "changes": [
+    [
+      1,
+      -160,
+      60
+    ],
+    [
+      2,
+      160,
+      0
+    ]
+  ]
+}

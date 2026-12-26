@@ -1,0 +1,9 @@
+# Retiming gates
+
+Frozen before implementation. Scope is one ordered, plain-text caption track in integer milliseconds. A timing suggestion requires review against the original media.
+
+1. Load, repair, export and reparse both plain SRT and WebVTT. Text, line breaks, IDs and order survive. Reject ambiguous markup, malformed times, invalid settings and unsafe overwrites. Show the exact blocking endpoint interval for infeasible requests and emit no repaired file.
+2. Every cue must intersect its original by at least one ms. Respect locked cues, clip limits, endpoint shift bounds, gaps and minimum duration including a configurable reading rate. Minimize peak absolute movement, then total movement. Verify both scores and infeasibility on at least 2,000 independent exhaustive small cases including locks and overlaps. A deliberately altered schedule must fail.
+3. Run the original editorial example, a counterexample for a local forward repair, and at least three WAI public tracks using timing and count measurements only. Compare nearest feasible forward placement and earliest possible placement against global repair on identical inputs and limits. Test 12, 15 and 18 units/s with 800 ms minimum, 80 ms gaps, 500 ms shift and the original final end. Report all outcomes, including ties and failures. Require one strict improvement over a feasible baseline and one successful repair where local placement fails. Policy values are scenarios.
+4. Profile 10,000 cues, five runs, median under 2 seconds per solve, process peak under 256 MiB on a single logical CPU. Report limits and baseline time. No network or runtime packages required.
+5. Verify static subpath, English and Chinese, keyboard, phone and desktop sizes, download parity, invalid input and console. Review code and product separately. Rebuild offline in a fresh directory and repeat before acceptance. Track deployment separately.

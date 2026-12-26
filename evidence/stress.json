@@ -1,0 +1,52 @@
+{
+  "n": 10000,
+  "node": "v24.22.3",
+  "icu": "78.3",
+  "platform": "linux",
+  "times": {
+    "local": [
+      21.731,
+      12.399,
+      2.019,
+      1.697,
+      7.667
+    ],
+    "earliest": [
+      19.626,
+      6.928,
+      3.988,
+      17.578,
+      9.87
+    ],
+    "global": [
+      46.91,
+      50.017,
+      10.083,
+      15.646,
+      24.134
+    ]
+  },
+  "median": {
+    "local": 7.667,
+    "earliest": 9.87,
+    "global": 24.134
+  },
+  "scores": {
+    "local": {
+      "peakMs": 467,
+      "totalMs": 2570000,
+      "moved": 10000
+    },
+    "earliest": {
+      "peakMs": 500,
+      "totalMs": 7430000,
+      "moved": 10000
+    },
+    "global": {
+      "peakMs": 234,
+      "totalMs": 2335000,
+      "moved": 5000
+    }
+  },
+  "peakKiB": 109812
+}

@@ -1,0 +1,3 @@
+Node.js 24.22.3 (ICU 78.3), runtime and CLI checks use built-ins only.
+CPython 3.12.14, standard library for oracle and release.
+Chromium 156.0.8078.79 for optional browser replay with browser.lock.

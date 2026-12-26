@@ -1,0 +1,318 @@
+{
+  "summary": {
+    "tracks": 8,
+    "cues": 89,
+    "trials": 24,
+    "local": 11,
+    "earliest": 15,
+    "global": 15,
+    "localBeaten": 11,
+    "localTied": 0,
+    "earliestBeaten": 15,
+    "earliestTied": 0
+  },
+  "night": {
+    "local": null,
+    "earliest": [
+      500,
+      4354
+    ],
+    "global": [
+      332,
+      1492
+    ]
+  },
+  "rows": [
+    {
+      "track": "captions",
+      "cps": 12,
+      "local": null,
+      "earliest": null,
+      "global": null
+    },
+    {
+      "track": "captions",
+      "cps": 15,
+      "local": [
+        267,
+        820
+      ],
+      "earliest": [
+        500,
+        9180
+      ],
+      "global": [
+        134,
+        766
+      ]
+    },
+    {
+      "track": "captions",
+      "cps": 18,
+      "local": [
+        79,
+        338
+      ],
+      "earliest": [
+        500,
+        9662
+      ],
+      "global": [
+        40,
+        338
+      ]
+    },
+    {
+      "track": "contrast",
+      "cps": 12,
+      "local": null,
+      "earliest": null,
+      "global": null
+    },
+    {
+      "track": "contrast",
+      "cps": 15,
+      "local": null,
+      "earliest": [
+        500,
+        8056
+      ],
+      "global": [
+        414,
+        3978
+      ]
+    },
+    {
+      "track": "contrast",
+      "cps": 18,
+      "local": [
+        79,
+        658
+      ],
+      "earliest": [
+        500,
+        12342
+      ],
+      "global": [
+        40,
+        658
+      ]
+    },
+    {
+      "track": "controls",
+      "cps": 12,
+      "local": null,
+      "earliest": null,
+      "global": null
+    },
+    {
+      "track": "controls",
+      "cps": 15,
+      "local": [
+        280,
+        1000
+      ],
+      "earliest": [
+        500,
+        6000
+      ],
+      "global": [
+        140,
+        720
+      ]
+    },
+    {
+      "track": "controls",
+      "cps": 18,
+      "local": [
+        80,
+        400
+      ],
+      "earliest": [
+        500,
+        6600
+      ],
+      "global": [
+        40,
+        400
+      ]
+    },
+    {
+      "track": "customizable",
+      "cps": 12,
+      "local": null,
+      "earliest": null,
+      "global": null
+    },
+    {
+      "track": "customizable",
+      "cps": 15,
+      "local": [
+        500,
+        1482
+      ],
+      "earliest": [
+        500,
+        7858
+      ],
+      "global": [
+        410,
+        1301
+      ]
+    },
+    {
+      "track": "customizable",
+      "cps": 18,
+      "local": [
+        320,
+        740
+      ],
+      "earliest": [
+        500,
+        8260
+      ],
+      "global": [
+        160,
+        740
+      ]
+    },
+    {
+      "track": "keyboard",
+      "cps": 12,
+      "local": null,
+      "earliest": null,
+      "global": null
+    },
+    {
+      "track": "keyboard",
+      "cps": 15,
+      "local": null,
+      "earliest": [
+        500,
+        7372
+      ],
+      "global": [
+        418,
+        2000
+      ]
+    },
+    {
+      "track": "keyboard",
+      "cps": 18,
+      "local": [
+        80,
+        560
+      ],
+      "earliest": [
+        500,
+        9440
+      ],
+      "global": [
+        40,
+        560
+      ]
+    },
+    {
+      "track": "layout",
+      "cps": 12,
+      "local": null,
+      "earliest": null,
+      "global": null
+    },
+    {
+      "track": "layout",
+      "cps": 15,
+      "local": null,
+      "earliest": null,
+      "global": null
+    },
+    {
+      "track": "layout",
+      "cps": 18,
+      "local": [
+        232,
+        984
+      ],
+      "earliest": [
+        500,
+        11016
+      ],
+      "global": [
+        116,
+        864
+      ]
+    },
+    {
+      "track": "notifications",
+      "cps": 12,
+      "local": null,
+      "earliest": null,
+      "global": null
+    },
+    {
+      "track": "notifications",
+      "cps": 15,
+      "local": null,
+      "earliest": [
+        500,
+        9683
+      ],
+      "global": [
+        498,
+        4528
+      ]
+    },
+    {
+      "track": "notifications",
+      "cps": 18,
+      "local": [
+        152,
+        784
+      ],
+      "earliest": [
+        500,
+        13216
+      ],
+      "global": [
+        76,
+        640
+      ]
+    },
+    {
+      "track": "understandable",
+      "cps": 12,
+      "local": null,
+      "earliest": null,
+      "global": null
+    },
+    {
+      "track": "understandable",
+      "cps": 15,
+      "local": null,
+      "earliest": [
+        500,
+        9034
+      ],
+      "global": [
+        438,
+        4946
+      ]
+    },
+    {
+      "track": "understandable",
+      "cps": 18,
+      "local": [
+        80,
+        960
+      ],
+      "earliest": [
+        500,
+        13040
+      ],
+      "global": [
+        40,
+        960
+      ]
+    }
+  ]
+}
